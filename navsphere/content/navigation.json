@@ -4,7 +4,7 @@
       "id": "42",
       "title": "40 AI",
       "icon": "",
-      "description": "來自 Linkwarden「40 AI」（32 條）",
+      "description": "來自 Linkwarden「40 AI」（26 條）",
       "enabled": true,
       "items": [
         {
@@ -40,14 +40,6 @@
           "enabled": true
         },
         {
-          "id": "42_2548",
-          "title": "腾讯云 - 控制台",
-          "href": "https://console.cloud.tencent.com/aiart/resource",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=console.cloud.tencent.com&sz=64",
-          "enabled": true
-        },
-        {
           "id": "42_2547",
           "title": "TurboScribe：將音訊和視頻轉換為文字",
           "href": "https://turboscribe.ai/zh-TW/",
@@ -72,14 +64,6 @@
           "enabled": true
         },
         {
-          "id": "42_2544",
-          "title": "英伟达突然宣布：MiniMax免费用了！附最全白嫖攻略",
-          "href": "https://mp.weixin.qq.com/s?chksm=f987b1f4cef038e2cb4afaf7b74891f7f1717afc9959f1c03595187833978bab950ba8dec235&exptype=unsubscribed_card_recommend_article_u2i_mainprocess_coarse_sort_tlfeeds&ranksessionid=1776689462_40&req_id=1776691521780919&mid=2247487110&sn=95f6f0537547379bc42118fa4210518e&idx=1&__biz=MzUxODU2NDM4MQ%3D%3D&scene=169&subscene=200&sessionid=1776689461&flutter_pos=359&clicktime=1776691803&enterid=1776691803&finder_biz_enter_id=5&jumppath=20020_1776691726288%2CHalfScreenTransparentActivity_1776691777297%2C20020_1776691778983%2C50094_1776691780584&jumppathdepth=4&ascene=56&fasttmpl_type=0&fasttmpl_fullversion=8218659-zh_CN-zip&fasttmpl_flag=0&realreporttime=1776691804005&devicetype=android-35&version=2800455a&nettype=WIFI&abtest_cookie=AAACAA%3D%3D&lang=zh_HK&session_us=gh_bea45953c8d7&countrycode=CN&exportkey=n_ChQIAhIQyuuUjWvM37LPSWjVIeqLhBLxAQIE97dBBAEAAAAAAPoBK69b7wIAAAAOpnltbLcz9gKNyK89dVj0e1dw4WF66Y4ECmB7FeLDzaP9wkF78GUB5YjlH0EEQfwrKaRJBa435EprIalIYephIfZSdPHfWFcsqx0qIqj8BhZ5SfbeQUwtyfyreckFNKI7q%2FP727slA5CErBLJ0%2BJqSo9t0oZyuExrLHIjbt0XN8JfgrCphkRYLApBCJmqqju0%2FjxyxMFBeNmCmVM7CA2EcPZOMRVrihU64NRDf1Myg2pgtniKCpfX6oQI8t%2FewG4bE35cVyOQtsYr6l9IIY0j9Bqs1CBwl0Mz2lE%3D&pass_ticket=3w%2BsCQ4kHU7CQt6kEDEXBrKXavxagz7II0azgUb%2Fl%2FXuQxMWfP%2FUsjMzcVJihQCZ&wx_header=3",
-          "description": "🔥 不用充值、分币不花，无限调用——英伟达这个福利，比Claude Pro香多了一个让整个AI圈震动的消息！",
-          "icon": "https://www.google.com/s2/favicons?domain=mp.weixin.qq.com&sz=64",
-          "enabled": true
-        },
-        {
           "id": "42_2543",
           "title": "MiniMax",
           "href": "https://www.minimaxi.com/",
@@ -93,14 +77,6 @@
           "href": "https://learnyourway.withgoogle.com/",
           "description": "",
           "icon": "https://www.google.com/s2/favicons?domain=learnyourway.withgoogle.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "42_2541",
-          "title": "Perplexity",
-          "href": "https://www.perplexity.ai/?login-source=floatingSignup&login-new=false",
-          "description": "Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-ti…",
-          "icon": "https://www.google.com/s2/favicons?domain=www.perplexity.ai&sz=64",
           "enabled": true
         },
         {
@@ -144,14 +120,6 @@
           "enabled": true
         },
         {
-          "id": "42_2535",
-          "title": "資訊主頁 – My First Project – Google Cloud 控制台",
-          "href": "https://console.cloud.google.com/home/dashboard?project=polished-leaf-245103&hl=zh-TW&pli=1",
-          "description": "Google Cloud Platform 可讓您使用與 Google 相同的基礎架構，建置、部署及調整各種應用程式、網站和服務。",
-          "icon": "https://www.google.com/s2/favicons?domain=console.cloud.google.com&sz=64",
-          "enabled": true
-        },
-        {
           "id": "42_2534",
           "title": "SiliconFlow",
           "href": "https://cloud.siliconflow.com/me/models",
@@ -176,27 +144,11 @@
           "enabled": true
         },
         {
-          "id": "42_2531",
-          "title": "Get API key | Google AI Studio",
-          "href": "https://aistudio.google.com/app/apikey",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=aistudio.google.com&sz=64",
-          "enabled": true
-        },
-        {
           "id": "42_2530",
           "title": "Explore",
           "href": "https://www.midjourney.com/explore?tab=top_week",
           "description": "Feed of the latest Midjourney creations.",
           "icon": "https://www.google.com/s2/favicons?domain=www.midjourney.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "42_2529",
-          "title": "令牌查询",
-          "href": "https://chaxun.huaapi.asia/",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=chaxun.huaapi.asia&sz=64",
           "enabled": true
         },
         {
@@ -786,7 +738,7 @@
       "id": "41",
       "title": "40 Finance",
       "icon": "",
-      "description": "來自 Linkwarden「40 Finance」（9 條）",
+      "description": "來自 Linkwarden「40 Finance」（8 條）",
       "enabled": true,
       "items": [
         {
@@ -851,14 +803,6 @@
           "href": "https://www.antbank.hk/home?lang=zh_hk",
           "description": "淘寶無上限豁免手續費兼領立減券及享運費減免，讓你淘得更盡興！首次申請額外賞HKD 100禮券，立即開通！",
           "icon": "https://www.google.com/s2/favicons?domain=www.antbank.hk&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "41_2432",
-          "title": "Envelope budgeting | Actual Budget",
-          "href": "https://actualbudget.org/docs/getting-started/envelope-budgeting",
-          "description": "Introduction",
-          "icon": "https://www.google.com/s2/favicons?domain=actualbudget.org&sz=64",
           "enabled": true
         }
       ],
@@ -1332,55 +1276,15 @@
       "id": "81",
       "title": "40 Reference",
       "icon": "",
-      "description": "來自 Linkwarden「40 Reference」（6 條）",
+      "description": "來自 Linkwarden「40 Reference」（1 條）",
       "enabled": true,
       "items": [
-        {
-          "id": "81_2430",
-          "title": "Home Bookmarks - WorkFlowy",
-          "href": "https://workflowy.com/#/9b8dacc510e4",
-          "description": "If you have a crazy job or an ambitious project, we will be your trusty sidekick. Workflow…",
-          "icon": "https://www.google.com/s2/favicons?domain=workflowy.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "81_2425",
-          "title": "一图讲清什么是6S管理",
-          "href": "https://mp.weixin.qq.com/s/KzAQecD2pRd3rh29z3ntZA",
-          "description": "① 🔄【6S架构】6S与5S的关系+第六个S的重要性\\x0a② 🛡【安全管理】生产现场安全管理的6个核心要素\\x0a③ 📋【安全检查】6S安全检查清单的制定方法\\x0a④ ⚠️【隐…",
-          "icon": "https://www.google.com/s2/favicons?domain=mp.weixin.qq.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "81_2424",
-          "title": "一图了解家用配电箱。",
-          "href": "https://mp.weixin.qq.com/s/CpSmTX_LImoD0fUvkW1UNg",
-          "description": "家用配电箱最全讲解来了❗️ 看似一个小箱子，藏着全屋用电的大讲究 标准家用配电箱配置： 总开关控全屋，漏保守护人身安全 照明、普通插座、厨房、空调、厨卫独立回路 各司其职，互不干扰…",
-          "icon": "https://www.google.com/s2/favicons?domain=mp.weixin.qq.com&sz=64",
-          "enabled": true
-        },
         {
           "id": "81_2423",
           "title": "Z-Library - Wikipedia",
           "href": "https://en.wikipedia.org/wiki/Z-Library",
           "description": "",
           "icon": "https://www.google.com/s2/favicons?domain=en.wikipedia.org&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "81_128",
-          "title": "网络工程师必看的工具清单",
-          "href": "https://mp.weixin.qq.com/s/J1ZoROmjSFiidK6lQoKQhQ",
-          "description": "\\x26lt;a class=\\x26quot;wx_topic_link\\x26quot; topic-id=\\x26quot;moylc0mt-brp4pb\\x26quot;…",
-          "icon": "https://www.google.com/s2/favicons?domain=mp.weixin.qq.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "81_127",
-          "title": "mp.weixin.qq.com/s?chksm=c5ebd2a3f29c5bb5e…",
-          "href": "https://mp.weixin.qq.com/s?chksm=c5ebd2a3f29c5bb5e2c78bf6c3d607e57e4658afb003dbf0fa2833121ceece60f54bb683a32a&exptype=unsubscribed_card_recommend_item_heat_tlfeeds&ranksessionid=1778201119_2&req_id=1778201119903485&mid=2247485011&sn=e30690d3d97d9a8449ba003d38b3d108&idx=1&__biz=Mzk5MDE4NDg2Mw%3D%3D&scene=169&subscene=200&sessionid=1778200720&flutter_pos=37&clicktime=1778201338&enterid=1778201338&finder_biz_enter_id=5&jumppath=10011_1778201234182%2C50094_1778201278792%2C10011_1778201281185%2C50094_1778201335465&jumppathdepth=4&ascene=56&fasttmpl_type=0&fasttmpl_fullversion=8247274-zh_CN-zip&fasttmpl_flag=0&realreporttime=1778201338537&devicetype=android-35&version=2800455a&nettype=WIFI&abtest_cookie=AAACAA%3D%3D&lang=zh_HK&session_us=gh_c65cf974cf31&countrycode=CN&exportkey=n_ChQIAhIQLp9VXSWbNstC%2BDmvFmNFXRLxAQIE97dBBAEAAAAAADDpMZt34YIAAAAOpnltbLcz9gKNyK89dVj0N4rpORk9dTGKqT614Pao6frMGkfVMXied7egkin3JqfN%2FfQWa8zlvihH9%2F8ffVJjCJahs3zX3kmbv5WrcuQANw6XLL4IgH9gA7dlB%2BoNvBFRGpC8Hi5fwNwrA0sxUyKSdLGuxZZhHCu2o8WIv770XVGiC5vkQ5KI51UIm2Y75vbX4Z5GbNIN%2BS%2BuP0iG0CRJkr8pD3U5PQu9VEMfRMrF%2BzCmImfhk0G2yTRjjKaCDLgkiOX6UxcG%2BWwxypksoIml%2B7yMFk1eDhgwMB0%3D&pass_ticket=9VuXetNt6OOqCpm7WGGSDRZEm88PWmY82jAQl3hnC6DCokJHZHdl6JfRqlED5Vv5&wx_header=3",
-          "description": "🔍 为什么要做「外网磁盘映射」？平时在公司传大文件靠U盘？在家想访问NAS里的设计稿/报表还得连VPN？",
-          "icon": "https://www.google.com/s2/favicons?domain=mp.weixin.qq.com&sz=64",
           "enabled": true
         }
       ],
@@ -1390,7 +1294,7 @@
       "id": "6",
       "title": "40 Shopping",
       "icon": "",
-      "description": "來自 Linkwarden「40 Shopping」（10 條）",
+      "description": "來自 Linkwarden「40 Shopping」（5 條）",
       "enabled": true,
       "items": [
         {
@@ -1426,46 +1330,6 @@
           "enabled": true
         },
         {
-          "id": "6_2549",
-          "title": "Fortress豐澤 - 香港專業大型電器官方網站",
-          "href": "https://www.fortress.com.hk/zh-hk/",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=www.fortress.com.hk&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "6_153",
-          "title": "淘宝",
-          "href": "https://www.taobao.com/",
-          "description": "淘宝网 - 亚洲较大的网上交易平台，提供各类服饰、美容、家居、数码、话费/点卡充值… 数亿优质商品，同时提供担保交易(先收货后付款)等安全交易保障服务，并由商家提供退货承诺、破损补…",
-          "icon": "https://www.google.com/s2/favicons?domain=www.taobao.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "6_152",
-          "title": "闲鱼 - 闲不住？上闲鱼！",
-          "href": "https://www.goofish.com/",
-          "description": "闲鱼，中国领先的闲置二手交易平台，趣味生活社区，从最初的C2C交易，到用户在这里分享技能、兴趣与经验，从物品到服务、从交易到交流，如今闲鱼累计用户数超5亿，日均交易额已突破10亿，…",
-          "icon": "https://www.google.com/s2/favicons?domain=www.goofish.com&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "6_151",
-          "title": "eBuy.mo",
-          "href": "https://ebuy.mo/",
-          "description": "專業網購服務：網購代收，免費代購，本地交收，倉儲代發，集運送貨，傢俬安裝，24H智能櫃，寄物暫存，代寄快遞等連鎖一站式服務。",
-          "icon": "https://www.google.com/s2/favicons?domain=ebuy.mo&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "6_150",
-          "title": "京东港澳版-专业的综合网上购物商城",
-          "href": "https://hk.jd.com/",
-          "description": "京东港澳版-专业的综合网上购物商城，为您提供正品低价的购物选择、优质便捷的服务体验。商品来自全球数十万品牌商家，囊括家电、手机、计算机、服装、居家、母婴、美妆、个护、食品等丰富品类…",
-          "icon": "https://www.google.com/s2/favicons?domain=hk.jd.com&sz=64",
-          "enabled": true
-        },
-        {
           "id": "6_149",
           "title": "Fortress豐澤 - 香港專業大型電器官方網站",
           "href": "https://www.fortress.com.hk/zh-hk/",
@@ -1480,7 +1344,7 @@
       "id": "34",
       "title": "40 Work",
       "icon": "",
-      "description": "來自 Linkwarden「40 Work」（13 條）",
+      "description": "來自 Linkwarden「40 Work」（10 條）",
       "enabled": true,
       "items": [
         {
@@ -1524,14 +1388,6 @@
           "enabled": true
         },
         {
-          "id": "34_2462",
-          "title": "Stock Images, Royalty-Free Images, Illustr…",
-          "href": "https://www.istockphoto.com/",
-          "description": "iStock. Explore the official iStock website for millions of exclusive, royalty-free, stock…",
-          "icon": "https://www.google.com/s2/favicons?domain=www.istockphoto.com&sz=64",
-          "enabled": true
-        },
-        {
           "id": "34_2461",
           "title": "食品安全資訊 - 食品添加劑",
           "href": "https://www.iam.gov.mo/foodsafety/c/foodsafetystandardonlinedb/table?AspxAutoDetectCookieSupport=1",
@@ -1570,22 +1426,6 @@
           "description": "於澳門聖安娜餅屋，輕鬆網上訂購美味的蛋糕、西餅、甜品和派對食品。適合生日、慶祝活動及日常享用。提供豐富選擇，享受便捷的網購店取及送貨服務。",
           "icon": "https://www.google.com/s2/favicons?domain=www.sthonore.com&sz=64",
           "enabled": true
-        },
-        {
-          "id": "34_2243",
-          "title": "Outlook",
-          "href": "https://onwma.cra.hk/owa/auth/logon.aspx?replaceCurrent=1&url=https%3a%2f%2fonwma.cra.hk%2fowa%2f",
-          "description": "michaelcheong@sthonore.com -",
-          "icon": "https://www.google.com/s2/favicons?domain=onwma.cra.hk&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "34_158",
-          "title": "moontv - Overview – Vercel",
-          "href": "https://vercel.com/michaelcheongs-projects/moontv",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=vercel.com&sz=64",
-          "enabled": true
         }
       ],
       "subCategories": []
@@ -1612,7 +1452,7 @@
       "id": "36",
       "title": "40 新聞·Gov",
       "icon": "",
-      "description": "來自 Linkwarden「40 新聞·Gov」（7 條）",
+      "description": "來自 Linkwarden「40 新聞·Gov」（6 條）",
       "enabled": true,
       "items": [
         {
@@ -1629,14 +1469,6 @@
           "href": "https://www.smg.gov.mo/zh",
           "description": "",
           "icon": "https://www.google.com/s2/favicons?domain=www.smg.gov.mo&sz=64",
-          "enabled": true
-        },
-        {
-          "id": "36_2472",
-          "title": "觀察清單 - Google 財經",
-          "href": "https://www.google.com/finance/portfolio/watchlist",
-          "description": "Google Finance provides real-time market quotes, international stock information, financia…",
-          "icon": "https://www.google.com/s2/favicons?domain=www.google.com&sz=64",
           "enabled": true
         },
         {
